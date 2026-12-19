@@ -1,5 +1,11 @@
 # Lantern Coast Rescue（灯塔海岸救援）
 
+[![Make the best flight game on make.fun](https://make.fun/badge/best-flight-game-20261219-1200.svg)](https://make.fun/bounty/best-flight-game-20261219-1200)
+[![Live rank](https://make.fun/badge/best-flight-game-20261219-1200/f2501235562-dot/lantern-coast-rescue/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200)
+[![Reward](https://make.fun/badge/best-flight-game-20261219-1200/f2501235562-dot/lantern-coast-rescue/reward.svg)](https://make.fun/bounty/best-flight-game-20261219-1200)
+
+Entered in the make.fun bounty [Make the best flight game](https://make.fun/bounty/best-flight-game-20261219-1200).
+
 An original pseudo-3D flying-boat relief game in a single HTML file.
 Canvas 2D, keyboard + mouse, fully offline — no network requests, no assets,
 no dependencies. Open `index.html` in a desktop browser and fly.
